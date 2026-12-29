@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.esim2sip/esim2sip",
+  "title": "esim2sip",
+  "description": "Check esim2sip voice eSIM lines, PBX registration, usage and billing. Sign-in required.",
+  "version": "0.1.0",
+  "websiteUrl": "https://esim2sip.io/docs/mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.esim2sip.io/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/ilinaya/esim2sip-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://esim2sip.io/icons/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ]
+}

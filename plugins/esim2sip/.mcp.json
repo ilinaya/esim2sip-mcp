@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "esim2sip": {
+      "type": "http",
+      "url": "https://mcp.esim2sip.io/mcp"
+    }
+  }
+}

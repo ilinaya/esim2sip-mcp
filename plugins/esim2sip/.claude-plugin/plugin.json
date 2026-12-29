@@ -1,0 +1,28 @@
+{
+  "name": "esim2sip",
+  "displayName": "esim2sip",
+  "version": "0.1.0",
+  "description": "Check esim2sip lines, PBX registration, usage and billing from Claude, and diagnose a line that will not register.",
+  "author": {
+    "name": "esim2sip",
+    "email": "hello@esim2sip.io",
+    "url": "https://esim2sip.io"
+  },
+  "homepage": "https://esim2sip.io",
+  "license": "MIT",
+  "keywords": [
+    "telecom",
+    "esim",
+    "sip",
+    "pbx",
+    "sbc",
+    "volte",
+    "voip",
+    "mexico"
+  ],
+  "documentationUrl": "https://esim2sip.io/docs/mcp/",
+  "supportUrl": "https://esim2sip.io/support/",
+  "privacyPolicyUrl": "https://esim2sip.io/privacy/",
+  "termsOfServiceUrl": "https://esim2sip.io/terms/",
+  "repository": "https://github.com/ilinaya/esim2sip-mcp"
+}
