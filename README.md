@@ -7,8 +7,6 @@ This repository holds the public client-side pieces only: a Claude plugin with t
 the Claude Code marketplace manifest, and the server description published to the MCP
 registry. The esim2sip service itself is hosted; an esim2sip account is required.
 
-> **Status:** in testing with selected accounts. Opens to all esim2sip customers on 12 January 2027.
-
 ## Connect
 
 | Client | How |
